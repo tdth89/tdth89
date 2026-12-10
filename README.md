@@ -4,14 +4,14 @@
 
 [hoangtm3979@gmail.com](mailto:hoangtm3979@gmail.com) · Ho Chi Minh City, Vietnam (UTC+7) · Open to remote Amazon marketplace roles.
 
-**10+ years in e-commerce · 2 Amazon US brand projects · 24 ASINs managed · 5 Amazon Ads certifications**
+**10+ years in e-commerce · 2 Amazon US brands through Brand Registry · 24 ASINs managed · 5 Amazon Ads certifications**
 
-I help manufacturers and brands build and operate Amazon sales channels, from market research and brand registration to listing, advertising, fulfillment, account operations and commercial analytics.
+I take manufacturer brands onto Amazon US end to end: US trademark applications and Amazon Brand Registry, market research, sales planning, retail packaging, factory production, FBA logistics, listings and advertising.
 
 ## Amazon experience
 
-- **2024–2025 · Hoan My Zipper:** Amazon Operations Lead; manufacturer channel launch, 24 ASINs, 6–7 new product lines generating sales, PPC and FBA. [HKK Zippers Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
-- **Mar–Jun 2026 · VIVUMAP:** brand registration support, listings, A+ Content and Storefront design. [VIVUMAP Store](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259).
+- **2024–2025 · Hoan My Zipper:** Amazon Operations Lead; end-to-end manufacturer channel launch, including US trademark applications for the name and logo, Brand Registry, retail packaging, factory production orders, freight and FBA pricing, shipment booking, 24 ASINs and 6–7 new product lines generating sales across the US, Canada and Mexico. [HKK Zippers Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
+- **Mar–Jun 2026 · VIVUMAP:** Amazon Brand Registry enrollment, listings, A+ Content and Storefront design. [VIVUMAP Store](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259).
 - **2014–2022 · AGO Gemstone:** Sales Manager & E-commerce; AGO and SNJ jewelry, Google Ads, Facebook Ads, online press placements and multichannel commerce.
 - **2011–2013 · Chodientu.vn:** B2B merchant development, marketplace sales, eBay/PayPal commerce.
 
