@@ -1,21 +1,30 @@
 # Truong Minh Hoang
 
-**Amazon Marketplace Operations · E-commerce Analytics · AI Decision Intelligence**
+**Amazon Marketplace Manager · Brand Launch · PPC · FBA Operations**
 
-**10+ years in e-commerce · 24 ASINs on Amazon US · 5 Amazon Ads certifications · Python decision lab with automated tests**
+[hoangtm3979@gmail.com](mailto:hoangtm3979@gmail.com) · Ho Chi Minh City, Vietnam (UTC+7) · Open to remote Amazon marketplace roles.
 
-I connect hands-on marketplace operations, customer and commercial analytics, and applied AI. My experience spans Chodientu.vn, eBay/PayPal cross-border commerce, domestic multichannel retail and Amazon US brand launch operations.
+**10+ years in e-commerce · 2 Amazon US brand projects · 24 ASINs managed · 5 Amazon Ads certifications**
 
-## Selected work
+I help manufacturers and brands build and operate Amazon sales channels, from market research and brand registration to listing, advertising, fulfillment, account operations and commercial analytics.
 
-- [Amazon & E-commerce Decision Intelligence](https://github.com/tdth89/amz) — brand launch, market intelligence, FBA and Seller Support, commercial decision analysis, Python decision lab.
-- [Amazon Ads Academy credentials](https://github.com/tdth89/amz/tree/main/credentials) — Advanced Retail, Sponsored Ads Advanced, DSP Advanced, Retail and Video Ads (2025).
-- [AI engineering portfolio](https://github.com/hoangtm3979) — product retrieval, machine learning and decision-support projects.
+## Amazon experience
 
-## Education
+- **2024–2025 · Hoan My Zipper:** Amazon Operations Lead; manufacturer channel launch, 24 ASINs, 6–7 new product lines generating sales, PPC and FBA. [HKK Zippers Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
+- **Mar–Jun 2026 · VIVUMAP:** brand registration support, listings, A+ Content and Storefront design. [VIVUMAP Store](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259).
+- **2014–2022 · AGO Gemstone:** Sales Manager & E-commerce; AGO and SNJ jewelry, Google Ads, Facebook Ads, online press placements and multichannel commerce.
+- **2011–2013 · Chodientu.vn:** B2B merchant development, marketplace sales, eBay/PayPal commerce.
 
-**Artificial Intelligence, UIT (VNU-HCM), 2024–2026 · GPA 8.42/10** — academic requirements completed.
+## Portfolio
+
+- [Amazon Marketplace Portfolio](https://github.com/tdth89/amz) — brand launch, market intelligence, inventory and Seller Support, commercial planning and catalog execution.
+- [Five Amazon Ads Academy certificates (PDF)](https://github.com/tdth89/amz/tree/main/credentials) — awarded July 2025.
+- [PPC & inventory decision tool](https://github.com/tdth89/amz/tree/main/decision_lab) — Python analytics tool with automated tests.
+
+## Education & languages
+
+Artificial Intelligence, UIT (VNU-HCM), 2024–2026 · GPA 8.42/10 · academic requirements completed.
 
 Information Technology, HCMUS (VNU-HCM), 2010.
 
-Based in Ho Chi Minh City, Vietnam · Open to international remote collaboration.
+Vietnamese: native · English: written communication for Seller Central and support cases.
