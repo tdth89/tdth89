@@ -11,8 +11,8 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 ## Amazon experience
 
 - **2024–2025 · Hoan My Zipper:** Amazon Operations Lead; end-to-end manufacturer channel launch, including US trademark applications for the name and logo, Brand Registry, retail packaging, factory production orders, freight and FBA pricing, shipment booking, 24 ASINs and 6–7 new product lines generating sales across the US, Canada and Mexico. [HKK Zippers Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
-- **Mar–Jun 2026 · VIVUMAP:** Amazon Brand Registry enrollment, listings, A+ Content and Storefront design. [VIVUMAP Store](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259).
-- **2014–2022 · AGO Gemstone:** Sales Manager & E-commerce; AGO and SNJ jewelry, Google Ads, Facebook Ads, online press placements and multichannel commerce.
+- **Mar–Jun 2026 · VIVUMAP (Freelance):** Amazon Brand Registry enrollment, listings, A+ Content and Storefront design. [VIVUMAP Store](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259).
+- **2014–2022 · AGO Gemstone:** Sales Manager & E-commerce; AGO and SNJ jewelry, Google Ads, Facebook Ads, online press placements and multichannel commerce; managed Google Ads and Facebook Ads budgets up to **USD 3,000/day at peak**.
 - **2011–2013 · Chodientu.vn:** B2B merchant development, marketplace sales, eBay/PayPal commerce.
 
 ## Portfolio
@@ -27,4 +27,4 @@ Artificial Intelligence, UIT (VNU-HCM), 2024–2026 · GPA 8.42/10 · academic r
 
 Information Technology, HCMUS (VNU-HCM), 2010.
 
-Vietnamese: native · English: written communication for Seller Central and support cases.
+Languages: Vietnamese (native), English.
