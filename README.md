@@ -8,6 +8,8 @@
 
 I take manufacturer brands onto Amazon US end to end: US trademark applications and Amazon Brand Registry, market research, sales planning, retail packaging, factory production, FBA logistics, listings and advertising.
 
+**[Try the US FBA calculator →](https://tdth89.github.io/amz/fba.html)** · Compare packaging, fulfillment fees and monthly profit in your browser.
+
 ## Amazon experience
 
 - **2024–2025 · Hoan My Zipper:** Amazon Operations Lead; end-to-end manufacturer channel launch, including US trademark applications for the name and logo, Brand Registry, retail packaging, factory production orders, freight and FBA pricing, shipment booking, 24 ASINs and 6–7 new product lines generating sales across the US, Canada and Mexico. [HKK Zippers Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
