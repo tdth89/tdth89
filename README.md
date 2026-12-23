@@ -4,7 +4,7 @@
 
 [hoangtm3979@gmail.com](mailto:hoangtm3979@gmail.com) · Ho Chi Minh City, Vietnam (UTC+7) · Open to remote Amazon marketplace roles.
 
-**10+ years in e-commerce · 2 Amazon US brands through Brand Registry · 24 ASINs managed · 5 Amazon Ads certifications**
+**10+ years in e-commerce  · 5 Amazon Ads certifications**
 
 I take manufacturer brands onto Amazon US end to end: US trademark applications and Amazon Brand Registry, market research, sales planning, retail packaging, factory production, FBA logistics, listings and advertising.
 
